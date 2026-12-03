@@ -1,58 +1,111 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio digital de Elayne.">
-  <title>Elayne | Portfólio</title>
+  <meta name="description" content="Portfólio profissional de Elayne Soares na área de Administração, com foco em gestão, organização e melhoria de processos.">
+  <meta name="theme-color" content="#fffdfb">
+  <title>Elayne Soares — Administração</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500&family=Sacramento&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="logo" href="#inicio" aria-label="Elayne, início">elayne<span>.</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navegacao">Menu</button>
-    <nav id="navegacao" class="navigation" aria-label="Navegação principal">
-      <a href="#sobre">Sobre</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#contato">Contato</a>
-    </nav>
+    <div class="header-inner">
+      <a class="logo" href="#inicio" aria-label="Elayne Soares, início">E</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navegacao" aria-label="Abrir menu"><span></span><span></span></button>
+      <nav id="navegacao" class="navigation" aria-label="Navegação principal">
+        <a class="active" href="#projetos">Experiências</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#especialidades">Competências</a>
+        <a href="#processo">Atuação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="header-spark" href="#contato" aria-label="Vamos conversar"><span></span>✦</a>
+    </div>
   </header>
 
   <main>
-    <section class="hero" id="inicio">
-      <p class="eyebrow">PORTFÓLIO DIGITAL</p>
-      <h1>Olá, eu sou <span>Elayne.</span></h1>
-      <p class="intro">Criatividade, ideias e projetos em um só lugar. Este é o começo da minha presença digital.</p>
-      <a class="button" href="#projetos">Conheça meu trabalho <span aria-hidden="true">↘</span></a>
-      <div class="hero-mark" aria-hidden="true">E</div>
+    <section class="hero page-wrap" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="script-greeting">Olá, eu sou</p>
+        <h1 id="hero-title">ELAYNE<br>SOARES</h1>
+        <p class="hero-role">ADMINISTRAÇÃO &amp; GESTÃO</p>
+        <p class="hero-description">Atuo com organização, análise e melhoria de processos para apoiar equipes e contribuir para resultados sustentáveis.</p>
+        <a class="button button-blue" href="#projetos">Conheça minha trajetória <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-visual" aria-label="Foto de Elayne">
+        <div class="portrait-placeholder"><img src="img/foto.jpeg" alt="Elayne Soares"></div>
+        <div class="vertical-outline" aria-hidden="true"></div>
+        <div class="thought-bubble"><span aria-hidden="true">✦</span><p>GESTÃO<br>COM FOCO<br>EM PESSOAS<br>E RESULTADOS</p></div>
+      </div>
+      <div class="stats" aria-label="Áreas de atuação">
+        <div class="stat"><span class="stat-icon">✦</span><div><strong>01</strong><span>Planejamento</span></div></div>
+        <div class="stat"><span class="stat-icon">♡</span><div><strong>02</strong><span>Processos</span></div></div>
+        <div class="stat"><span class="stat-icon">◎</span><div><strong>03</strong><span>Análise</span></div></div>
+        <div class="stat"><span class="stat-icon">⊕</span><div><strong>04</strong><span>Colaboração</span></div></div>
+      </div>
     </section>
 
-    <section class="section about" id="sobre">
-      <p class="eyebrow">UM POUCO SOBRE MIM</p>
-      <h2>Ideias que ganham forma.</h2>
-      <p>Este espaço é dedicado a apresentar quem sou, o que faço e os projetos que me inspiram. Em breve, você encontrará mais detalhes por aqui.</p>
-    </section>
-
-    <section class="section projects" id="projetos">
+    <section class="projects page-wrap section-pad" id="projetos" aria-labelledby="projects-title">
       <div class="section-heading">
-        <div><p class="eyebrow">TRABALHOS SELECIONADOS</p><h2>Projetos</h2></div>
-        <span class="project-count">01 — 03</span>
+        <div><p class="eyebrow">TRAJETÓRIA PROFISSIONAL</p><h2 id="projects-title">EXPERIÊNCIAS <span>✦</span></h2></div>
+        <a class="text-link" href="#contato">Fale comigo <span aria-hidden="true">→</span></a>
       </div>
       <div class="project-grid">
-        <article class="project-card project-one"><span>01 / EM BREVE</span><h3>Projeto um</h3><p>Uma nova ideia está tomando forma.</p></article>
-        <article class="project-card project-two"><span>02 / EM BREVE</span><h3>Projeto dois</h3><p>Um espaço para compartilhar meu processo.</p></article>
-        <article class="project-card project-three"><span>03 / EM BREVE</span><h3>Projeto três</h3><p>Mais novidades em breve.</p></article>
+        <a class="project-card project-one" href="#contato" aria-label="Experiência em planejamento e organização">
+          <div class="project-info"><h3>PLANEJAMENTO<br>&amp; ROTINAS</h3><p>ORGANIZAÇÃO<br>ADMINISTRATIVA</p></div><div class="project-image"><span>FOTO OU PROJETO</span></div><span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="project-card project-two" href="#contato" aria-label="Experiência em processos e melhoria contínua">
+          <div class="project-info"><h3>PROCESSOS<br>&amp; MELHORIA</h3><p>EFICIÊNCIA<br>OPERACIONAL</p></div><div class="project-image"><span>FOTO OU PROJETO</span></div><span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="project-card project-three" href="#contato" aria-label="Experiência em análise e apoio à gestão">
+          <div class="project-info"><h3>ANÁLISE<br>&amp; GESTÃO</h3><p>INDICADORES<br>E RESULTADOS</p></div><div class="project-image"><span>FOTO OU PROJETO</span></div><span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
       </div>
     </section>
 
-    <section class="contact" id="contato">
-      <p class="eyebrow">VAMOS CONVERSAR?</p>
-      <h2>Tem uma ideia<br>em mente?</h2>
-      <a class="contact-link" href="mailto:contato@exemplo.com">Entre em contato <span aria-hidden="true">↗</span></a>
+    <section class="about-tools page-wrap section-pad" id="sobre">
+      <div class="tools" id="especialidades">
+        <div class="mini-heading"><h2>COMPETÊNCIAS</h2><span></span></div>
+        <div class="tool-grid" aria-label="Competências administrativas">
+          <div class="tool"><b>PL</b><span>Planejamento</span></div><div class="tool"><b>OR</b><span>Organização</span></div><div class="tool"><b>AN</b><span>Análise</span></div><div class="tool"><b>CO</b><span>Comunicação</span></div>
+          <div class="tool"><b>EQ</b><span>Equipe</span></div><div class="tool"><b>PR</b><span>Processos</span></div><div class="tool"><b>ME</b><span>Metas</span></div><div class="tool"><b>RE</b><span>Relatórios</span></div>
+        </div>
+      </div>
+      <div class="about-copy"><p class="eyebrow">SOBRE MIM <span>✦</span></p><p>Sou uma profissional interessada em administração, gestão e desenvolvimento de equipes. Gosto de transformar desafios do dia a dia em processos mais claros, apoiar decisões com organização e análise, e colaborar para que objetivos se convertam em resultados.</p><span class="signature">Elayne Soares</span></div>
+      <div class="about-photo" role="img" aria-label="Espaço reservado para uma foto de Elayne"><span>IMAGEM</span></div>
+    </section>
+
+    <section class="process-section" id="processo">
+      <div class="page-wrap process-inner">
+        <div class="process-title"><span></span><h2>COMO POSSO CONTRIBUIR</h2><span></span></div>
+        <div class="process-grid">
+          <article class="process-step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>ENTENDER</h3><p>Mapear necessidades, prioridades<br>e objetivos da equipe.</p></article>
+          <article class="process-step"><span class="step-number">02</span><div class="step-icon">✧</div><h3>PLANEJAR</h3><p>Organizar recursos, prazos<br>e etapas de trabalho.</p></article>
+          <article class="process-step"><span class="step-number">03</span><div class="step-icon">✎</div><h3>ESTRUTURAR</h3><p>Definir processos, responsabilidades<br>e formas de acompanhamento.</p></article>
+          <article class="process-step"><span class="step-number">04</span><div class="step-icon">▱</div><h3>EXECUTAR</h3><p>Colaborar com as pessoas<br>para fazer o plano acontecer.</p></article>
+          <article class="process-step"><span class="step-number">05</span><div class="step-icon">⚒</div><h3>AVALIAR</h3><p>Acompanhar indicadores e<br>identificar melhorias.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contato">
+      <div class="page-wrap contact-inner">
+        <div class="testimonial" aria-live="polite">
+          <span class="quote-mark">“</span><div class="quote-content"><p class="quote-text">Este espaço pode destacar uma recomendação profissional sobre sua organização, colaboração e contribuição para a equipe.</p><p class="quote-author">— ADICIONE AQUI UM DEPOIMENTO REAL</p><div class="quote-dots" aria-label="Depoimento"><button class="selected" type="button" aria-label="Depoimento"></button></div></div>
+        </div>
+        <div class="contact-cta"><div class="mail-icon" aria-hidden="true">✉</div><div><h2>VAMOS CONSTRUIR<br>BONS RESULTADOS</h2><p>Estou aberta a oportunidades na área de Administração.</p><a class="button button-light" href="mailto:ola@elaynesoares.com">Entre em contato <span aria-hidden="true">→</span></a></div></div>
+      </div>
     </section>
   </main>
 
-  <footer><a class="logo" href="#inicio">elayne<span>.</span></a><p>© <span id="year"></span> Elayne. Feito com carinho.</p><a href="#inicio">Voltar ao topo ↑</a></footer>
+  <footer class="site-footer">
+    <div class="footer-main page-wrap"><a class="logo" href="#inicio" aria-label="Elayne, início">E</a><p class="footer-tagline">ADMINISTRAÇÃO COM ORGANIZAÇÃO<br>RESPONSABILIDADE E COLABORAÇÃO.</p><div class="footer-contact"><a href="mailto:ola@elaynesoares.com">✉ &nbsp;ola@elaynesoares.com</a><span>⌖ &nbsp;Sousa, Paraíba</span></div><div class="social-links" aria-label="Redes sociais"><a href="https://linkedin.com" aria-label="LinkedIn">in</a><a href="https://instagram.com" aria-label="Instagram">◎</a><a href="#contato" aria-label="Perfil profissional">P</a><a href="#contato" aria-label="Currículo">CV</a></div></div>
+    <div class="footer-bottom"><div class="page-wrap"><span>© <span id="year"></span> ELAYNE SOARES. TODOS OS DIREITOS RESERVADOS.</span><div><a href="#contato">POLÍTICA DE PRIVACIDADE</a><a href="#contato">TERMOS E CONDIÇÕES</a></div></div></div>
+  </footer>
 </body>
 </html>
